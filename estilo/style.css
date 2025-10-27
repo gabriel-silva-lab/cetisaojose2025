@@ -3,4 +3,18 @@
 * {
     margin: 0px;
     padding: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+header {
+    background: url(../img/escola.jpg) no-repeat center;
+    background-size: cover;
+    height: 15vh;
+}
+
+header h1 {
+    padding: 20px;
+    box-shadow: 2px 0px 0px black;
+    color: green;
+    text-align: center;
 }
