@@ -7,7 +7,7 @@
 }
 
 header {
-    background: url(../img/escola.jpg) no-repeat center;
+    background: url(../img/escola.jpg) no-repeat center center;
     background-size: cover;
     height: 15vh;
 }
@@ -17,4 +17,30 @@ header h1 {
     box-shadow: 2px 0px 0px black;
     color: green;
     text-align: center;
+}
+nav {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+a{
+    border: none;
+  background: none;
+    color: #fff;
+    text-decoration: none;
+    transition: 0.3s;
+}
+.hamburger{
+  
+  border-top: 3px solid #fff;
+  cursor: pointer;
+}
+.hamburger::before,
+.hamburger::after{
+    content:"";
+    display: block;
+    width: 30px;
+    height: 3px;
+    margin-top: 5px;
+
 }
